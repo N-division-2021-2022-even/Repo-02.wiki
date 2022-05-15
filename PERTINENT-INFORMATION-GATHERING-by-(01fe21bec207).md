@@ -1,4 +1,56 @@
-# COFFEE VENDING MACHINE:
+# 1)AUTOMATIC SANITARY NAPKIN VENDING MACHINE:
+## FUNCTION:
+A automatic sanitary napkin vending machine is an automated machine that provides napkins to the customers after the acceptance of money.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsfULlyjp2Ozob5rLi7oqcwKymZIVl8-n6Ig&usqp=CAU)
+
+
+## ELECTRICAL AND MECHANICAL COMPONENTS REQUIRED:
+
+ Arduino
+ Coin Acceptor
+ DC motor
+ Display
+ Spring
+ Motor Drive IC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 2)COFFEE VENDING MACHINE:
  Coffee vending machine is a vending machine that dispenses hot coffee and other coffee beverages.
 The machine was invented in the United states by the Rudd-Melikian company in 1947,debuting as the "Kwik Kafe".several US companies also began manufacturing the machines in 1947, and by 1955 over 60,000 existed in the us today coffee vending machines exist in various areas of the world
 , and are very common in Japan.
@@ -47,6 +99,20 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 ## REFERENCE
 
 https://www.theengineeringprojects.com/2021/11/smart-coffee-vending-machine-using-arduino.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

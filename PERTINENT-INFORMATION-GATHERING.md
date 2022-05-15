@@ -40,7 +40,7 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 
 
 
-![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/8-28-1024x652.j![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/8-28-1024x652.jpg)pg)
+![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/8-28-1024x652.j
 
 
 

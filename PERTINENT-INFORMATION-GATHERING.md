@@ -53,8 +53,3 @@ https://www.theengineeringprojects.com/2021/11/smart-coffee-vending-machine-usin
 
 
 
-|SI.NO|NAME|USN|CONTACT NUMBER|
-|-----|----|---|--------------|
-|1|VISHNU|01FE|7698689|
-|2|SHASHANK|136|68587|
-

@@ -5,8 +5,8 @@ The machine was invented in the United states by the Rudd-Melikian company in 19
 ![](https://5.imimg.com/data5/FS/TG/MU/SELLER-10771349/tea-coffee-vending-machine-500x500.jpg)
 
 
-## ELECTRICAL COMPONENTS REQUIRED:
-Arduino UNO
+## ELECTRICAL COMPONENTS REQUIRED
+AURDINO UNO 
 ![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/1-34.jpg)
 
 LCD display

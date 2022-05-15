@@ -80,7 +80,9 @@ Sub-systems involved:
 1.	Assembling of articles
 2.	Medicine vending rack mechanism using Two Servos
 3.	Medicine Dose Boxes-
+
 4.	SD Card data logging-
+
 ![image](https://user-images.githubusercontent.com/105140704/168489615-fabd73e8-e3ca-42e9-8fcb-7649d1f57220.png)
 
 

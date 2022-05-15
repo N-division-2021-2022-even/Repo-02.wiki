@@ -46,6 +46,7 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 
 ## REFERENCE
 
+https://www.theengineeringprojects.com/2021/11/smart-coffee-vending-machine-using-arduino.html
 
 
 

@@ -10,7 +10,7 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 
 
 ## ELECTRICAL COMPONENTS REQUIRED:-
-1.AURDINO UNO
+1.  AURDINO UNO
 
 
 
@@ -20,16 +20,16 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 
 
 
-2.LCD DISPLAY
+2.  LCD DISPLAY
 
 
 ![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/5-33.jpg)
 
-3.4 BUTTONS
+3.  4 BUTTONS
 
-4.8 MOTORS
+4.  8 MOTORS
 
-5.PCF 8574
+5.  PCF 8574
 
 
 

@@ -49,7 +49,7 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 https://www.theengineeringprojects.com/2021/11/smart-coffee-vending-machine-using-arduino.html
 
 
-
+![WhatsApp Image 2022-05-12 at 8 38 53 AM](https://user-images.githubusercontent.com/105139060/168475071-31364812-e7fc-4fc0-807b-84507f51d467.jpeg)
 
 
 

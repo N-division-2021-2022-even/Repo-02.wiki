@@ -17,6 +17,9 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 ![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/1-34.jpg)
 
 
+
+
+
 2.LCD DISPLAY
 
 
@@ -31,6 +34,14 @@ To accept the amount of money letting the costumer to choose the type of coffee 
 
 
 ![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/4-35.jpg)
+
+
+## Circuit diagram and working:
+
+
+
+![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/8-28-1024x652.j![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/8-28-1024x652.jpg)pg)
+
 
 
 

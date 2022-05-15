@@ -6,7 +6,8 @@ The machine was invented in the United states by the Rudd-Melikian company in 19
 
 
 ## ELECTRICAL COMPONENTS REQUIRED:-
-1.AURDINO UNO![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/1-34.jpg)
+![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/1-34.jpg)
+1.AURDINO UNO
 
 2.LCD DISPLAY![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/5-33.jpg)
 

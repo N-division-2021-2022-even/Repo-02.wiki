@@ -5,5 +5,5 @@ The machine was invented in the United states by the Rudd-Melikian company in 19
 ![](https://5.imimg.com/data5/FS/TG/MU/SELLER-10771349/tea-coffee-vending-machine-500x500.jpg)
 ## WORKING PRINCIPLE:
     These machines produce a beverage from the coffee bean itself. Beans are poured into a hopper at the top of the machines and released into a grinder when the user makes the appropriate payment. The ground coffee is then mixed with water, milk and/or sugar according to taste.
-         ![](https://instrumentationtools.com/wp-content/uploads/2018/11/PLC-Ladder-Logic-for-Automatic-Coffee-Machine.png)
+      ![](https://instrumentationtools.com/wp-content/uploads/2018/11/PLC-Ladder-Logic-for-Automatic-Coffee-Machine.png)
 

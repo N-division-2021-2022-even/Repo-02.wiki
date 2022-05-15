@@ -53,9 +53,11 @@ A automatic sanitary napkin vending machine is an automated machine that provide
 
 
 
+## REFERENCE:
 
 
 
+https://ijsrem.com/download/automatic-sanitary-napkin-vending-machine-using-arduino/
 
 
 

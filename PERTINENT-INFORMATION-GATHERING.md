@@ -8,10 +8,14 @@ The machine was invented in the United states by the Rudd-Melikian company in 19
 ## ELECTRICAL COMPONENTS REQUIRED:
 Arduino UNO
 ![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/1-34.jpg)
+
 LCD display
-https://www.theengineeringprojects.com/wp-content/uploads/2021/11/5-33.jpg
+![](https://www.theengineeringprojects.com/wp-content/uploads/2021/11/5-33.jpg)
+
 4 Buttons
+
 8 Motors
+
 PCF8574
 
 

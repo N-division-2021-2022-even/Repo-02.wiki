@@ -13,5 +13,24 @@ A medicine vending machine stores the basic meds required for the hostel student
 |8.|Should it provide receipt?|No |Function|
 |9.|Should the machine be user friendly?|Yes |Objective|
 |10.|What other features are expected?|It should have indicator process to signal completion |Function|
-
+## Basic Survey and Requirements
+| Sl.No | Observation from Surveys | Requirements |
+|-------|--------------------------|--------------|
+|1.| Size of the machine | It could fit anywhere |
+|2.| Weight of the machine | It should be easy to carry and transportable |
+|3.| Materials to be used | Materials used to build must be reliable, non-toxic and light weight |
+|4.| Cost | It should be built with minimum cost as possible |
+|5.| No. of meds to dispense | The machine could dispense upto 5 meds at a time |
+## Identifying Client's Objective
+| Sl.No | Objectives |
+|-------|------------|
+|1.| Machine should be user-friendly |
+|2.| Machine must be hygienic |
+|3.| Machine should be portable |
+|4.| Machine should be semi-automatic |
+## Identify Constraints
+| Sl.No | Constraints |
+|-------|-------------|
+|1.| Machine must weight less than 2.5kg |
+ 
 

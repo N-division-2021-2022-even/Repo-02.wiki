@@ -8,7 +8,7 @@ A medicine vending machine stores the basic meds required for the hostel student
 |3.|What should be the price range?|Rs 4000-5000|Constraint|
 |4.|What should be the dimension of the machine?|1.5ftx1.5ftx1.5ft|Constraint|
 |5.|What should be the weight of the machine?|Less than 2.5 kg |Constraint|
-|6.|What Should be the mode of payment?|Coins |Objective|
+|6.|What Should be the mode of payment?|Coins/Tokens  |Objective|
 |7.|It should be portable or fixed?|Portable |Objective|
 |8.|Should it provide receipt?|No |Function|
 |9.|Should the machine be user friendly?|Yes |Objective|
@@ -32,5 +32,18 @@ A medicine vending machine stores the basic meds required for the hostel student
 | Sl.No | Constraints |
 |-------|-------------|
 |1.| Machine must weight less than 2.5kg |
+|2.| Dimensions 4 cubic ft |
+|3.| Prize should be within the range Rs 4000-5000 |
+|4.| Compartments should be 2-3 |
+
+## Establishing Functions
+| Sl.No | Objectives |
+|-------|------------|
+|1.| Displaying Contents: a. Read and display the content present in compartment, b. Display the selected once and even the amount required for it. |
+|2.| Processing : Sensing the Coin which was let in. |
+|3.| Delivering: Accurately selecting the required med and delivering it. |
+
+## Problem Definition:-
+Design a semi-automatic Medicine vending machine which is able to do accurately vending of different types of medicines to the costumer, it should be user friendly and portable machine
  
 

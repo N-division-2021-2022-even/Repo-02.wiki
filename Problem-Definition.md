@@ -44,6 +44,6 @@ A medicine vending machine stores the basic meds required for the hostel student
 |3.| Delivering: Accurately selecting the required med and delivering it. |
 
 ## Problem Definition:-
-Design a semi-automatic Medicine vending machine which is able to do accurately vending of different types of medicines to the costumer, it should be user friendly and portable machine
+Design a semi-automatic Medicine vending machine which is able to do accurately vending of different types of medicines to the costumer, it should be user friendly and portable machine. Machine should have the volume up to 192kcc, it should be able to vend one medicine at one time when token or coin is processed. The machine should indicate the costumer when next token should added, it need to display the medicine remaining in machine once it is called out, it should be built with price budget within Rs 3000
  
 

@@ -1,5 +1,5 @@
 # Need Statement
-A medicine vending machine stores the basic meds required for the hostel students. Hostel Students don't have the facility to procure the meds immediately.
+A medicine vending machine(Balms) stores the basic meds required for the hostel students, Medical stores . Hostel Students don't have the facility to procure the meds immediately, Medical stores especially in villages.
 ## Question and Answers 
 |Sl.No|    Questions    |    Answers    |    Objective/Function/Constraints    |
 |-----|-----------------|---------------|--------------------------------------|
